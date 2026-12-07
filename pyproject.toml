@@ -7,7 +7,15 @@ authors = [
     { name = "MW Yang", email = "56329167+avven1re@users.noreply.github.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "jupyter>=1.1.1",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "torch>=2.15.0",
+    "transformers>=5.26.0",
+]
 
 [project.scripts]
 tiny-search = "tiny_search:main"
@@ -15,3 +23,8 @@ tiny-search = "tiny_search:main"
 [build-system]
 requires = ["uv_build>=0.13.12,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
